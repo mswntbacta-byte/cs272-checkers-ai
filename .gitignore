@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 results_quick/
-_edit_*.mp4
-_explained_*.mp4
-*.wav
 *.mp4
+*.wav
+*.docx
+push.bat

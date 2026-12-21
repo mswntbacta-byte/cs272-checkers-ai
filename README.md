@@ -61,13 +61,11 @@ failure_cases.py         horizon-effect measurement and unconverted-win example
 play_pygame.py           Pygame board for the demo
 play_console.py          console play
 demo.bat                 Windows menu for the live demo
-push.bat                 one-click push of this folder to the public GitHub repo
 make_demo_video.py       records the demo games to demo_video.mp4
 make_edit_video.py       renders the square 60 fps "edit" with camera moves and synthesised sound
 make_explained_video.py  widescreen edit + panel: nodes, pruning check, candidate scores, alpha,
                          evaluation breakdown and a live depth-2 pruning tree (all real values)
-demo_video_full.mp4      full demo video: explained edit (1:20) then the plain demo recording (1:06)
-demo_video.mp4           plain recording of both demo games (1:06)
+CS272_P09_Checkers_AI_Report.pdf   technical report
 tests/test_checkers.py   unit tests (rules, perft counts, Alpha-Beta = Minimax)
 results/                 raw CSVs, summaries, figures, environment.txt
 ```
@@ -94,6 +92,10 @@ plies in a row with no capture and no man move, or at 200 plies.
 
 Written by the group with generative-AI assistance (Claude, Anthropic) for
 code drafting, debugging and report editing. No existing checkers
-implementation or repository was copied. Standard libraries used: NumPy-free
-pure Python for the game and search, pandas and matplotlib for analysis,
-Pygame for the optional board.
+implementation or repository was copied. The game and search are pure Python;
+pandas and matplotlib are used for analysis, Pygame for the board, and
+OpenCV/NumPy only for the video scripts.
+
+The demo videos are not stored in the repository (size); run
+`make_demo_video.py`, `make_edit_video.py` or `make_explained_video.py`
+to regenerate them, or see the LMS submission.
