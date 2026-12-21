@@ -1,0 +1,9 @@
+FC1 positions: 120
+FC1 blunders (>= 80) without quiescence: 13
+FC1 blunders (>= 80) with quiescence: 5
+FC1 same move chosen: 74
+FC1 median loss without quiescence: 0.0
+FC1 median loss with quiescence: 0.0
+FC1 example: {'position': 68, 'ply': 36, 'legal_moves': 9, 'loss_no_quiescence': 202, 'loss_with_quiescence': 0, 'move_no_quiescence': '(1,6)->(2,5)', 'move_with_quiescence': '(0,1)->(1,2)'}
+FC2 game: opening_seed 2026, AI colour black, plies 200, end ply_cap, AI pieces 6, baseline pieces 4
+FC2 final counts black (1, 5) white (3, 1)

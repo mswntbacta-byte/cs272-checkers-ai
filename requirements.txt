@@ -1,0 +1,5 @@
+pandas>=2.0
+matplotlib>=3.7
+pygame>=2.5
+numpy>=1.24
+opencv-python>=4.8   # only for make_edit_video.py

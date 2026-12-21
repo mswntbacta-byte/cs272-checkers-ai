@@ -1,0 +1,20 @@
+  E1: Minimax-d2 (material) vs Random: W93 D4 L3 (1s)
+  wrote /home/claude/checkers-ai/results/e1_baseline_vs_random.csv
+  E2: AlphaBeta-d2 (full eval) vs Minimax-d2 (material): W43 D54 L3 (4s)
+  E2: AlphaBeta-d4 (full eval) vs Minimax-d2 (material): W68 D32 L0 (20s)
+  E2: AlphaBeta-d6 (full eval) vs Minimax-d2 (material): W85 D15 L0 (137s)
+  wrote /home/claude/checkers-ai/results/e2_alphabeta_vs_baseline.csv
+  E3: AlphaBeta-d4 (material) vs Minimax-d2 (material): W50 D50 L0 (13s)
+  E3: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (material): W27 D62 L11 (37s)
+  E3: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no quiescence): W33 D53 L14 (36s)
+  wrote /home/claude/checkers-ai/results/e3_depth_vs_evaluation.csv
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no advance): W21 D43 L36 (38s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no centre): W24 D50 L26 (47s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no back_row): W27 D51 L22 (43s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no mobility): W22 D50 L28 (40s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no vulnerable): W22 D58 L20 (37s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no trade): W37 D40 L23 (30s)
+  E4: AlphaBeta-d4 (full eval) vs AlphaBeta-d4 (no chase): W34 D39 L27 (36s)
+  wrote /home/claude/checkers-ai/results/e4_feature_ablation.csv
+  E5: 680 searches (10s)
+  wrote /home/claude/checkers-ai/results/e5_pruning.csv

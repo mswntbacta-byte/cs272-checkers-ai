@@ -1,0 +1,5 @@
+agent_a,agent_b,games,wins,draws,losses,score,ci95_low,ci95_high,draws_by_no_progress,draws_by_ply_cap,draws_a_ahead_2plus,mean_plies,a_nodes_per_move,a_time_per_move_ms,a_max_time_ms,a_max_depth,a_peak_stored,b_nodes_per_move,b_time_per_move_ms
+Minimax-d2 (material),Random,100,93,4,3,0.95,0.912,0.988,4,0,4,56.5,32.4,0.68,4.8,2,27,1.0,0.01
+AlphaBeta-d2 (full eval),Minimax-d2 (material),100,43,54,3,0.7,0.646,0.754,17,37,3,131.2,37.5,0.62,5.1,8,34,37.1,0.61
+AlphaBeta-d4 (full eval),Minimax-d2 (material),100,68,32,0,0.84,0.794,0.886,12,20,6,115.9,374.6,6.01,56.2,10,60,33.1,0.56
+AlphaBeta-d6 (full eval),Minimax-d2 (material),100,85,15,0,0.925,0.89,0.96,4,11,2,87.9,3338.5,53.78,564.2,12,88,31.6,0.57

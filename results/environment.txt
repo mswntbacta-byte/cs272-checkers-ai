@@ -1,0 +1,8 @@
+python 3.13.18
+platform Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39
+processor x86_64
+cpu_count 2
+base_seed 2026
+opening_plies 4
+full_weights {'man': 100, 'king': 160, 'advance': 3, 'centre': 6, 'back_row': 10, 'mobility': 2, 'vulnerable': -15, 'trade': 4, 'chase': -3}
+material_only {'man': 100, 'king': 150}
